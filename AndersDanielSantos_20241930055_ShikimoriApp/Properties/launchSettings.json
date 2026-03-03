@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AndersDanielSantos_20241930055_ShikimoriApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
